@@ -1,17 +1,23 @@
-<picture>
+<h1 align="center">
   <img src="./assets/nemesis-banner.svg" width="1100" alt="Nemesis · Desarrollo web y programación · Bogotá, Colombia">
-</picture>
+</h1>
 
-Exploro el desarrollo web y la programación con proyectos prácticos. En mi GitHub comparto sitios web, juegos pequeños y ejercicios en distintos lenguajes.
+<p align="center">Desde Bogotá, exploro el desarrollo web y la programación creando sitios, juegos pequeños y ejercicios prácticos.</p>
+
+<p align="center">
+  <a href="#proyectos-destacados">Proyectos destacados</a> ·
+  <a href="https://github.com/Nemesis-dev18?tab=repositories">Todos los repositorios</a>
+</p>
 
 ## Proyectos destacados
 
-| Proyecto | Qué encontrarás | Lenguaje |
-| :--- | :--- | :--- |
-| **[Detox de pantallas](https://github.com/Nemesis-dev18/Pagina_detox_pantallas-)** | Proyecto web sobre hábitos de uso de pantallas, en fase alfa. | `Go` |
-| **[Ratón](https://github.com/Nemesis-dev18/Raton-)** | Juego que sigue el movimiento del puntero. | `Java` |
-| **[Cup P](https://github.com/Nemesis-dev18/Cup_P)** | Ejercicios y archivos de talleres de programación. | `Python` |
-| **[Proyectos Ruby](https://github.com/Nemesis-dev18/projectos_ruby)** | Prácticas y proyectos para explorar el lenguaje. | `Ruby` |
+<p align="center">
+  <a href="https://github.com/Nemesis-dev18/Pagina_detox_pantallas-"><img src="./assets/project-detox.svg" width="48%" alt="Detox de pantallas · Hábitos digitales · GO"></a>
+  <a href="https://github.com/Nemesis-dev18/Raton-"><img src="./assets/project-raton.svg" width="48%" alt="Ratón · Juego de puntero · JAVA"></a>
+  <br>
+  <a href="https://github.com/Nemesis-dev18/Cup_P"><img src="./assets/project-cup.svg" width="48%" alt="Cup P · Talleres de programación · PYTHON"></a>
+  <a href="https://github.com/Nemesis-dev18/projectos_ruby"><img src="./assets/project-ruby.svg" width="48%" alt="Proyectos Ruby · Prácticas y ejercicios · RUBY"></a>
+</p>
 
 ## Lenguajes
 
@@ -19,5 +25,3 @@ Exploro el desarrollo web y la programación con proyectos prácticos. En mi Git
 ![Java](https://img.shields.io/badge/Java-414197?style=for-the-badge)
 ![Go](https://img.shields.io/badge/Go-146077?style=for-the-badge&logo=go&logoColor=white)
 ![Ruby](https://img.shields.io/badge/Ruby-8B356D?style=for-the-badge&logo=ruby&logoColor=white)
-
-[Ver todos mis repositorios →](https://github.com/Nemesis-dev18?tab=repositories)
