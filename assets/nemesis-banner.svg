@@ -21,8 +21,12 @@
   </defs>
   <style>
     .orbit { animation: orbit 12s linear infinite; }
+    .counter-orbit { animation: counter-orbit 24s linear infinite; }
+    .pulse { animation: pulse 4s ease-in-out infinite; }
+    @keyframes counter-orbit { to { transform: rotate(-360deg); } }
+    @keyframes pulse { 0%, 100% { opacity: .38; } 50% { opacity: 1; } }
     @keyframes orbit { to { transform: rotate(360deg); } }
-    @media (prefers-reduced-motion: reduce) { .orbit { animation: none; } }
+    @media (prefers-reduced-motion: reduce) { .orbit, .counter-orbit, .pulse { animation: none; } }
   </style>
   <g clip-path="url(#frame)">
     <rect width="1100" height="330" fill="url(#bg)"/>
@@ -36,6 +40,11 @@
     <text x="62" y="270" fill="#c6bddf" font-family="system-ui, sans-serif" font-size="20">Bogotá, Colombia</text>
     <g transform="translate(848 165)">
       <circle r="130" fill="none" stroke="#8679cc" stroke-opacity=".34" stroke-dasharray="1 7"/>
+      <g class="counter-orbit">
+        <path d="M0 -130A130 130 0 0 0 -74 -107" fill="none" stroke="#8ff8ff" stroke-width="2" stroke-opacity=".55" stroke-linecap="round"/>
+        <circle cy="-130" r="4" fill="#a7fbff"/>
+      </g>
+      <circle class="pulse" r="93" fill="none" stroke="#a28bf0" stroke-opacity=".38" stroke-dasharray="15 7 2 7"/>
       <circle r="108" fill="none" stroke="url(#orbit)" stroke-opacity=".46"/>
       <circle r="80" fill="#171934" stroke="#9882df" stroke-opacity=".36"/>
       <path d="M-33 33V-33L33 33V-33" fill="none" stroke="url(#orbit)" stroke-width="11" stroke-linejoin="round" stroke-linecap="round"/>
