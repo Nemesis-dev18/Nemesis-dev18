@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 132" width="420" height="132" role="img" aria-label="Detox de pantallas · Hábitos digitales · GO">
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#10132a"/><stop offset="1" stop-color="#102c3b"/></linearGradient><pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M14 0H0V14" fill="none" stroke="#6cece8" stroke-opacity=".12"/></pattern><clipPath id="clip"><rect width="420" height="132" rx="15"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="420" height="132" fill="url(#bg)"/><path d="M343 0H420V132H282Z" fill="url(#grid)"/><path d="M0 19v94" stroke="#6cece8" stroke-width="5" opacity=".9"/>
+<text x="24" y="32" fill="#6cece8" font-family="monospace" font-size="12" font-weight="700" letter-spacing="2.5">GO</text>
+<text x="24" y="66" fill="#f6f4ff" font-family="system-ui,sans-serif" font-size="25" font-weight="750">Detox de pantallas</text>
+<text x="24" y="94" fill="#c5c9de" font-family="system-ui,sans-serif" font-size="15">Hábitos digitales</text>
+<rect x="316" y="34" width="64" height="64" rx="16" fill="#0c1024" stroke="#6cece8" stroke-opacity=".52"/>
+<g transform="translate(348 66) scale(.76)" fill="none" stroke="#6cece8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="-24" y="-19" width="48" height="30" rx="5"/><path d="M0 11v11m-13 0h26m-79-22h26" opacity=".8"/><path d="M-14-3h6l4-7 6 15 5-8h7"/></g>
+<path d="m394 21 8-8m-6 0h6v6" fill="none" stroke="#6cece8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x=".5" y=".5" width="419" height="131" rx="14.5" fill="none" stroke="#6cece8" stroke-opacity=".36"/></svg>
