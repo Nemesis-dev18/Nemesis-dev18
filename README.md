@@ -1,4 +1,4 @@
-# Jen Paul Delgadillo Moreno
+# Jean Paul Delgadillo Moreno
 **Técnico en sistemas · Soporte TI · Bogotá, Colombia**
 
 Desde hace tres años trabajo de forma independiente ayudando a usuarios a resolver problemas con sus computadores y redes. Instalo Windows y Linux, realizo mantenimiento de equipos y doy soporte tanto a distancia como en sitio.
